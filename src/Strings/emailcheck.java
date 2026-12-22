@@ -3,7 +3,20 @@ package Strings;
 public class emailcheck {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+		 Scanner sc=new Scanner(System.in);
+
+	        System.out.print("Enter your email: ");
+	        String email=sc.nextLine();
+
+	        String regex="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$";
+
+	        if (email.matches(regex)) {
+	            System.out.println("Valid Email Address");
+	        } else {
+	            System.out.println("Invalid Email Address");
+	        }
+
+	        sc.close();
 
 	}
 

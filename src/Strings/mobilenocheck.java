@@ -3,7 +3,16 @@ package Strings;
 public class mobilenocheck {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+		 Scanner sc = new Scanner(System.in);
+
+	        System.out.print("Enter Mobile Number : ");
+	        String str = sc.nextLine();
+
+	        if(str.matches("[0-9]{10}")) {
+	        	System.out.println("Vaild Mobile Number");
+	        } else {
+	        	System.out.println("Invalid Mobile Number");
+	        }
 
 	}
 

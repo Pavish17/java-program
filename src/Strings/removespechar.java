@@ -3,8 +3,16 @@ package Strings;
 public class removespechar {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+		 Scanner sc = new Scanner(System.in);
+
+	        System.out.print("Enter a string: ");
+	        String str = sc.nextLine();
+
+	        String result = str.replaceAll("[^a-zA-Z0-9]", "");
+
+	        System.out.println("String after removing special characters: " + result);
+
+	        sc.close();
 
 	}
-
 }

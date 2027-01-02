@@ -1,5 +1,5 @@
 package Strings;
-
+import java.util.*;
 public class removespechar {
 
 	public static void main(String[] args) {

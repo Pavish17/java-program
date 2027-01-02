@@ -1,5 +1,5 @@
 package Strings;
-
+import java.util.*;
 public class passwordcheck {
 
 	public static void main(String[] args) {
